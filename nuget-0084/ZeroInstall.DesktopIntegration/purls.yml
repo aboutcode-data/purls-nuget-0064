@@ -101,3 +101,4 @@
 - pkg:nuget/ZeroInstall.DesktopIntegration@2.29.1
 - pkg:nuget/ZeroInstall.DesktopIntegration@2.29.2
 - pkg:nuget/ZeroInstall.DesktopIntegration@2.29.3
+- pkg:nuget/ZeroInstall.DesktopIntegration@2.30.1
