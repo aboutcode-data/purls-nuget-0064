@@ -8,4 +8,7 @@
 - pkg:nuget/TKWF.Ext.Permissions.Abstractions@0.2.2-preview.0.260
 - pkg:nuget/TKWF.Ext.Permissions.Abstractions@0.2.2-preview.0.261
 - pkg:nuget/TKWF.Ext.Permissions.Abstractions@0.2.2-preview.0.60
+- pkg:nuget/TKWF.Ext.Permissions.Abstractions@0.2.3-preview.0.112
+- pkg:nuget/TKWF.Ext.Permissions.Abstractions@0.2.3-preview.0.145
 - pkg:nuget/TKWF.Ext.Permissions.Abstractions@0.2.3-preview.0.3
+- pkg:nuget/TKWF.Ext.Permissions.Abstractions@0.2.3-preview.0.82
