@@ -6,6 +6,9 @@
 - pkg:nuget/Soenneker.Cloudflare.Workers@11.0.638
 - pkg:nuget/Soenneker.Cloudflare.Workers@11.0.653
 - pkg:nuget/Soenneker.Cloudflare.Workers@11.0.661
+- pkg:nuget/Soenneker.Cloudflare.Workers@11.0.665
+- pkg:nuget/Soenneker.Cloudflare.Workers@11.0.668
+- pkg:nuget/Soenneker.Cloudflare.Workers@11.0.670
 - pkg:nuget/Soenneker.Cloudflare.Workers@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Workers@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Workers@3.0.100
