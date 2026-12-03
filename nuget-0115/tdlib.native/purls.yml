@@ -15,4 +15,5 @@
 - pkg:nuget/tdlib.native@1.8.21.2-preview
 - pkg:nuget/tdlib.native@1.8.29
 - pkg:nuget/tdlib.native@1.8.45
+- pkg:nuget/tdlib.native@1.8.70
 - pkg:nuget/tdlib.native@1.8.9
