@@ -7,6 +7,9 @@
 - pkg:nuget/Soenneker.Persona.OpenApiClientUtil@11.0.301
 - pkg:nuget/Soenneker.Persona.OpenApiClientUtil@11.0.321
 - pkg:nuget/Soenneker.Persona.OpenApiClientUtil@11.0.323
+- pkg:nuget/Soenneker.Persona.OpenApiClientUtil@11.0.329
+- pkg:nuget/Soenneker.Persona.OpenApiClientUtil@11.0.330
+- pkg:nuget/Soenneker.Persona.OpenApiClientUtil@11.0.333
 - pkg:nuget/Soenneker.Persona.OpenApiClientUtil@4.0.114
 - pkg:nuget/Soenneker.Persona.OpenApiClientUtil@4.0.128
 - pkg:nuget/Soenneker.Persona.OpenApiClientUtil@4.0.133
