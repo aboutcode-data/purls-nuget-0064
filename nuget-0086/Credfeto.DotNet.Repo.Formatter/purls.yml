@@ -223,6 +223,10 @@
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter@1.5.41.4515-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter@1.5.41.4516-update-credfeto
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter@1.5.42.4526-main
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter@1.5.42.4528
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter@1.5.43.4527-main
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter@1.5.43.4534-pull-410-merge
+- pkg:nuget/Credfeto.DotNet.Repo.Formatter@1.5.44.4541-glob-generated
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter@1.5.6.3376-main
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter@1.5.6.3377
 - pkg:nuget/Credfeto.DotNet.Repo.Formatter@1.5.7.3378-main
