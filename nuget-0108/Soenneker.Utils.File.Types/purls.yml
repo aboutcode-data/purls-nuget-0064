@@ -23,6 +23,9 @@
 - pkg:nuget/Soenneker.Utils.File.Types@1.0.9
 - pkg:nuget/Soenneker.Utils.File.Types@11.0.1741
 - pkg:nuget/Soenneker.Utils.File.Types@11.0.1755
+- pkg:nuget/Soenneker.Utils.File.Types@11.0.1761
+- pkg:nuget/Soenneker.Utils.File.Types@11.0.1763
+- pkg:nuget/Soenneker.Utils.File.Types@11.0.1766
 - pkg:nuget/Soenneker.Utils.File.Types@2.0.1
 - pkg:nuget/Soenneker.Utils.File.Types@2.0.2
 - pkg:nuget/Soenneker.Utils.File.Types@2.0.24
