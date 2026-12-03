@@ -56,3 +56,5 @@
 - pkg:nuget/Liwendong.Utility@2.8.7
 - pkg:nuget/Liwendong.Utility@2.8.8
 - pkg:nuget/Liwendong.Utility@2.8.9
+- pkg:nuget/Liwendong.Utility@3.3.2
+- pkg:nuget/Liwendong.Utility@3.3.4
