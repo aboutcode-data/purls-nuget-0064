@@ -24,3 +24,4 @@
 - pkg:nuget/BarcodeLib.Barcode.Code.Core@8.0.0.25
 - pkg:nuget/BarcodeLib.Barcode.Code.Core@8.0.0.39
 - pkg:nuget/BarcodeLib.Barcode.Code.Core@8.0.0.42
+- pkg:nuget/BarcodeLib.Barcode.Code.Core@8.0.0.45
