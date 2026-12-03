@@ -217,6 +217,9 @@
 - pkg:nuget/Soenneker.ServiceBus.Receptor@11.0.2120
 - pkg:nuget/Soenneker.ServiceBus.Receptor@11.0.2123
 - pkg:nuget/Soenneker.ServiceBus.Receptor@11.0.2124
+- pkg:nuget/Soenneker.ServiceBus.Receptor@11.0.2129
+- pkg:nuget/Soenneker.ServiceBus.Receptor@11.0.2132
+- pkg:nuget/Soenneker.ServiceBus.Receptor@11.0.2133
 - pkg:nuget/Soenneker.ServiceBus.Receptor@2.0.1
 - pkg:nuget/Soenneker.ServiceBus.Receptor@2.0.2
 - pkg:nuget/Soenneker.ServiceBus.Receptor@2.0.213
