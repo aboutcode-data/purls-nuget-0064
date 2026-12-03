@@ -7,3 +7,4 @@
 - pkg:nuget/Sidio.Mediator.SourceGenerator@2.0.7-preview
 - pkg:nuget/Sidio.Mediator.SourceGenerator@2.0.8-preview
 - pkg:nuget/Sidio.Mediator.SourceGenerator@2.0.9
+- pkg:nuget/Sidio.Mediator.SourceGenerator@2.2.0
