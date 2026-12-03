@@ -310,6 +310,9 @@
 - pkg:nuget/Soenneker.Blob.Delete@11.0.3187
 - pkg:nuget/Soenneker.Blob.Delete@11.0.3191
 - pkg:nuget/Soenneker.Blob.Delete@11.0.3195
+- pkg:nuget/Soenneker.Blob.Delete@11.0.3213
+- pkg:nuget/Soenneker.Blob.Delete@11.0.3219
+- pkg:nuget/Soenneker.Blob.Delete@11.0.3222
 - pkg:nuget/Soenneker.Blob.Delete@2.0.1
 - pkg:nuget/Soenneker.Blob.Delete@2.0.2
 - pkg:nuget/Soenneker.Blob.Delete@2.0.3
