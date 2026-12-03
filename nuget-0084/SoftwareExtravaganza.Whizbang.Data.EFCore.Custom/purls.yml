@@ -124,7 +124,10 @@
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.EFCore.Custom@0.4458.0-alpha.17
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.EFCore.Custom@0.4522.0-alpha.1031
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.EFCore.Custom@0.4522.0-alpha.1080
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Data.EFCore.Custom@0.4522.0-alpha.1160
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.EFCore.Custom@0.4522.0-alpha.120
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Data.EFCore.Custom@0.4522.0-alpha.1221
+- pkg:nuget/SoftwareExtravaganza.Whizbang.Data.EFCore.Custom@0.4522.0-alpha.1238
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.EFCore.Custom@0.4522.0-alpha.133
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.EFCore.Custom@0.4522.0-alpha.15
 - pkg:nuget/SoftwareExtravaganza.Whizbang.Data.EFCore.Custom@0.4522.0-alpha.216
