@@ -9,6 +9,9 @@
 - pkg:nuget/Soenneker.Validators.Email.Mx@11.0.2839
 - pkg:nuget/Soenneker.Validators.Email.Mx@11.0.2845
 - pkg:nuget/Soenneker.Validators.Email.Mx@11.0.2850
+- pkg:nuget/Soenneker.Validators.Email.Mx@11.0.2868
+- pkg:nuget/Soenneker.Validators.Email.Mx@11.0.2873
+- pkg:nuget/Soenneker.Validators.Email.Mx@11.0.2875
 - pkg:nuget/Soenneker.Validators.Email.Mx@2.1.1
 - pkg:nuget/Soenneker.Validators.Email.Mx@2.1.10
 - pkg:nuget/Soenneker.Validators.Email.Mx@2.1.100
