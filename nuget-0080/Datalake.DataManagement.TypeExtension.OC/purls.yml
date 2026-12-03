@@ -3,3 +3,6 @@
 - pkg:nuget/Datalake.DataManagement.TypeExtension.OC@1.0.130
 - pkg:nuget/Datalake.DataManagement.TypeExtension.OC@1.0.132
 - pkg:nuget/Datalake.DataManagement.TypeExtension.OC@1.0.133
+- pkg:nuget/Datalake.DataManagement.TypeExtension.OC@1.0.140-beta
+- pkg:nuget/Datalake.DataManagement.TypeExtension.OC@1.0.140-beta2
+- pkg:nuget/Datalake.DataManagement.TypeExtension.OC@1.0.140-beta4
