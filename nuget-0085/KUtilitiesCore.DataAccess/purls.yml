@@ -19,3 +19,4 @@
 - pkg:nuget/KUtilitiesCore.DataAccess@1.6.5.4
 - pkg:nuget/KUtilitiesCore.DataAccess@1.6.7.1
 - pkg:nuget/KUtilitiesCore.DataAccess@1.6.8
+- pkg:nuget/KUtilitiesCore.DataAccess@2.0.0
