@@ -4,3 +4,4 @@
 - pkg:nuget/CacheManager.Redis@1.3.0
 - pkg:nuget/CacheManager.Redis@1.4.0
 - pkg:nuget/CacheManager.Redis@2.0.0
+- pkg:nuget/CacheManager.Redis@2.3.1
