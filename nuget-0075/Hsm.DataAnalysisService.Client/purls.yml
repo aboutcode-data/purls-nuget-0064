@@ -14,3 +14,4 @@
 - pkg:nuget/Hsm.DataAnalysisService.Client@4.0.1
 - pkg:nuget/Hsm.DataAnalysisService.Client@4.1.0
 - pkg:nuget/Hsm.DataAnalysisService.Client@4.1.1
+- pkg:nuget/Hsm.DataAnalysisService.Client@6.0.0
