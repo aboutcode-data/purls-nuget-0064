@@ -16,3 +16,4 @@
 - pkg:nuget/Umbraco.Cms.Integrations.Crm.Dynamics@2.0.0
 - pkg:nuget/Umbraco.Cms.Integrations.Crm.Dynamics@3.0.0
 - pkg:nuget/Umbraco.Cms.Integrations.Crm.Dynamics@4.0.0
+- pkg:nuget/Umbraco.Cms.Integrations.Crm.Dynamics@7.0.0-rc1
