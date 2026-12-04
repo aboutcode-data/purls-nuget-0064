@@ -1,1 +1,6 @@
 - pkg:nuget/LiteBus.Commands.Extensions.Autofac@4.1.0
+- pkg:nuget/LiteBus.Commands.Extensions.Autofac@7.0.0-preview.3
+- pkg:nuget/LiteBus.Commands.Extensions.Autofac@8.0.0-preview.2
+- pkg:nuget/LiteBus.Commands.Extensions.Autofac@8.0.0-preview.3
+- pkg:nuget/LiteBus.Commands.Extensions.Autofac@8.0.0-preview.7
+- pkg:nuget/LiteBus.Commands.Extensions.Autofac@8.0.0-preview.8
