@@ -1,3 +1,13 @@
+- pkg:nuget/Soenneker.Make.HttpClients@11.0.171
+- pkg:nuget/Soenneker.Make.HttpClients@11.0.176
+- pkg:nuget/Soenneker.Make.HttpClients@11.0.180
+- pkg:nuget/Soenneker.Make.HttpClients@11.0.181
+- pkg:nuget/Soenneker.Make.HttpClients@11.0.198
+- pkg:nuget/Soenneker.Make.HttpClients@11.0.204
+- pkg:nuget/Soenneker.Make.HttpClients@11.0.206
+- pkg:nuget/Soenneker.Make.HttpClients@11.0.208
+- pkg:nuget/Soenneker.Make.HttpClients@11.0.210
+- pkg:nuget/Soenneker.Make.HttpClients@11.0.216
 - pkg:nuget/Soenneker.Make.HttpClients@4.0.10
 - pkg:nuget/Soenneker.Make.HttpClients@4.0.11
 - pkg:nuget/Soenneker.Make.HttpClients@4.0.113

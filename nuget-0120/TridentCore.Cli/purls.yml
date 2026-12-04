@@ -7,3 +7,5 @@
 - pkg:nuget/TridentCore.Cli@0.4.0
 - pkg:nuget/TridentCore.Cli@0.8.17
 - pkg:nuget/TridentCore.Cli@0.8.9
+- pkg:nuget/TridentCore.Cli@2.0.0
+- pkg:nuget/TridentCore.Cli@2.7.0
