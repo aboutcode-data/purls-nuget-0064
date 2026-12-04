@@ -5,3 +5,4 @@
 - pkg:nuget/CertesSlim@3.9.1
 - pkg:nuget/CertesSlim@3.9.2
 - pkg:nuget/CertesSlim@4.1.0
+- pkg:nuget/CertesSlim@5.0.0-beta-93
