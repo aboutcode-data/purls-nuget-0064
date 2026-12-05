@@ -1,4 +1,9 @@
 - pkg:nuget/Trifork.Aspire.Hosting.Corax@0.1.0-preview.2
 - pkg:nuget/Trifork.Aspire.Hosting.Corax@0.1.0-preview.3
 - pkg:nuget/Trifork.Aspire.Hosting.Corax@0.1.0-preview.4
+- pkg:nuget/Trifork.Aspire.Hosting.Corax@0.11.0
+- pkg:nuget/Trifork.Aspire.Hosting.Corax@0.13.1
+- pkg:nuget/Trifork.Aspire.Hosting.Corax@0.13.3
+- pkg:nuget/Trifork.Aspire.Hosting.Corax@0.13.7
 - pkg:nuget/Trifork.Aspire.Hosting.Corax@0.3.0
+- pkg:nuget/Trifork.Aspire.Hosting.Corax@0.8.0

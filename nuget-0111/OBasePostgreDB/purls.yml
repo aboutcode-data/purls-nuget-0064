@@ -3,6 +3,10 @@
 - pkg:nuget/OBasePostgreDB@26.10.25
 - pkg:nuget/OBasePostgreDB@26.10.31
 - pkg:nuget/OBasePostgreDB@26.10.35
+- pkg:nuget/OBasePostgreDB@26.11.16
+- pkg:nuget/OBasePostgreDB@26.11.19
+- pkg:nuget/OBasePostgreDB@26.11.30
+- pkg:nuget/OBasePostgreDB@26.12.1
 - pkg:nuget/OBasePostgreDB@26.6.26
 - pkg:nuget/OBasePostgreDB@26.6.28
 - pkg:nuget/OBasePostgreDB@26.6.34
