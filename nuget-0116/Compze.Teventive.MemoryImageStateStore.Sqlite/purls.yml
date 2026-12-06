@@ -1,5 +1,6 @@
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.Sqlite@0.2.3-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.Sqlite@0.4.0-alpha
+- pkg:nuget/Compze.Teventive.MemoryImageStateStore.Sqlite@0.4.15-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.Sqlite@0.4.4-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.Sqlite@0.4.7-alpha
 - pkg:nuget/Compze.Teventive.MemoryImageStateStore.Sqlite@0.4.9-alpha
