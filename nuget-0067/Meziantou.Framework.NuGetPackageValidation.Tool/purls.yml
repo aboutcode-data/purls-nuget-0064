@@ -33,3 +33,4 @@
 - pkg:nuget/Meziantou.Framework.NuGetPackageValidation.Tool@2.0.0
 - pkg:nuget/Meziantou.Framework.NuGetPackageValidation.Tool@2.0.15
 - pkg:nuget/Meziantou.Framework.NuGetPackageValidation.Tool@2.0.18
+- pkg:nuget/Meziantou.Framework.NuGetPackageValidation.Tool@2.0.26
