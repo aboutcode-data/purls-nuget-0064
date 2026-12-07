@@ -6,3 +6,5 @@
 - pkg:nuget/Compze.Tessaging.MySql@0.8.14-alpha
 - pkg:nuget/Compze.Tessaging.MySql@0.8.16-alpha
 - pkg:nuget/Compze.Tessaging.MySql@0.8.22-alpha
+- pkg:nuget/Compze.Tessaging.MySql@0.8.30-alpha
+- pkg:nuget/Compze.Tessaging.MySql@0.8.34-alpha
