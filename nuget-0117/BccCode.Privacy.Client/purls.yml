@@ -11,3 +11,4 @@
 - pkg:nuget/BccCode.Privacy.Client@1.0.43
 - pkg:nuget/BccCode.Privacy.Client@1.0.52-beta.210
 - pkg:nuget/BccCode.Privacy.Client@1.0.9
+- pkg:nuget/BccCode.Privacy.Client@2.0.1
