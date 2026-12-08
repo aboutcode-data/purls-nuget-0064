@@ -2,6 +2,7 @@
 - pkg:nuget/Weasel.Storage@10.0.0-alpha.12
 - pkg:nuget/Weasel.Storage@10.0.0-alpha.3
 - pkg:nuget/Weasel.Storage@10.0.0-alpha.4
+- pkg:nuget/Weasel.Storage@10.0.1
 - pkg:nuget/Weasel.Storage@9.17.0
 - pkg:nuget/Weasel.Storage@9.20.1
 - pkg:nuget/Weasel.Storage@9.20.2
@@ -14,3 +15,4 @@
 - pkg:nuget/Weasel.Storage@9.46.0
 - pkg:nuget/Weasel.Storage@9.46.1
 - pkg:nuget/Weasel.Storage@9.48.0
+- pkg:nuget/Weasel.Storage@9.51.3
