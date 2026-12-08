@@ -84,6 +84,7 @@
 - pkg:nuget/Indigina.Tms.CarrierGateway.Client@1.0.263
 - pkg:nuget/Indigina.Tms.CarrierGateway.Client@1.0.27
 - pkg:nuget/Indigina.Tms.CarrierGateway.Client@1.0.271
+- pkg:nuget/Indigina.Tms.CarrierGateway.Client@1.0.272
 - pkg:nuget/Indigina.Tms.CarrierGateway.Client@1.0.28
 - pkg:nuget/Indigina.Tms.CarrierGateway.Client@1.0.29
 - pkg:nuget/Indigina.Tms.CarrierGateway.Client@1.0.3
