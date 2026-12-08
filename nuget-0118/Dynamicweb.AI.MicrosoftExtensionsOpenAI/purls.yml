@@ -25,6 +25,7 @@
 - pkg:nuget/Dynamicweb.AI.MicrosoftExtensionsOpenAI@10.28.10
 - pkg:nuget/Dynamicweb.AI.MicrosoftExtensionsOpenAI@10.28.16
 - pkg:nuget/Dynamicweb.AI.MicrosoftExtensionsOpenAI@10.29.0-PreRelease
+- pkg:nuget/Dynamicweb.AI.MicrosoftExtensionsOpenAI@10.29.16
 - pkg:nuget/Dynamicweb.AI.MicrosoftExtensionsOpenAI@10.29.3-PreRelease
 - pkg:nuget/Dynamicweb.AI.MicrosoftExtensionsOpenAI@10.29.8
 - pkg:nuget/Dynamicweb.AI.MicrosoftExtensionsOpenAI@10.30.4
