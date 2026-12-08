@@ -8,6 +8,7 @@
 - pkg:nuget/VirtoCommerce.Xapi.Data@3.1027.0
 - pkg:nuget/VirtoCommerce.Xapi.Data@3.1030.0
 - pkg:nuget/VirtoCommerce.Xapi.Data@3.1033.0-alpha.240-vcst-5640
+- pkg:nuget/VirtoCommerce.Xapi.Data@3.1035.0
 - pkg:nuget/VirtoCommerce.Xapi.Data@3.800.0
 - pkg:nuget/VirtoCommerce.Xapi.Data@3.800.0-alpha.2-vcst-1352
 - pkg:nuget/VirtoCommerce.Xapi.Data@3.800.0-alpha.3-vcst-1352
