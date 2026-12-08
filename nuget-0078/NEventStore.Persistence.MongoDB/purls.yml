@@ -4,6 +4,7 @@
 - pkg:nuget/NEventStore.Persistence.MongoDB@11.0.0
 - pkg:nuget/NEventStore.Persistence.MongoDB@11.0.0-beta.1
 - pkg:nuget/NEventStore.Persistence.MongoDB@12.0.0
+- pkg:nuget/NEventStore.Persistence.MongoDB@14.0.0
 - pkg:nuget/NEventStore.Persistence.MongoDB@5.0.0-beta
 - pkg:nuget/NEventStore.Persistence.MongoDB@5.0.0.101
 - pkg:nuget/NEventStore.Persistence.MongoDB@5.0.0.103
