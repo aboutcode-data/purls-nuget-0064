@@ -132,6 +132,7 @@
 - pkg:nuget/Org.Cdk8s.CdktfResolver@0.0.31
 - pkg:nuget/Org.Cdk8s.CdktfResolver@0.0.310
 - pkg:nuget/Org.Cdk8s.CdktfResolver@0.0.32
+- pkg:nuget/Org.Cdk8s.CdktfResolver@0.0.327
 - pkg:nuget/Org.Cdk8s.CdktfResolver@0.0.33
 - pkg:nuget/Org.Cdk8s.CdktfResolver@0.0.34
 - pkg:nuget/Org.Cdk8s.CdktfResolver@0.0.35
