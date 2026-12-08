@@ -84,3 +84,5 @@
 - pkg:nuget/dotllm@0.3.0-dev.5490
 - pkg:nuget/dotllm@0.3.0-dev.5652
 - pkg:nuget/dotllm@0.3.0-dev.5694
+- pkg:nuget/dotllm@0.3.0-dev.5809
+- pkg:nuget/dotllm@0.3.0-dev.5816
