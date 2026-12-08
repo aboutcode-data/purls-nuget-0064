@@ -22,3 +22,5 @@
 - pkg:nuget/Webority.Delivery.EntityFrameworkCore@0.70.1
 - pkg:nuget/Webority.Delivery.EntityFrameworkCore@0.70.3
 - pkg:nuget/Webority.Delivery.EntityFrameworkCore@0.72.1
+- pkg:nuget/Webority.Delivery.EntityFrameworkCore@0.82.0
+- pkg:nuget/Webority.Delivery.EntityFrameworkCore@0.83.0
