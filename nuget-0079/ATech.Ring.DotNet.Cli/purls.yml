@@ -111,3 +111,4 @@
 - pkg:nuget/ATech.Ring.DotNet.Cli@5.2.0
 - pkg:nuget/ATech.Ring.DotNet.Cli@5.2.1
 - pkg:nuget/ATech.Ring.DotNet.Cli@5.2.2
+- pkg:nuget/ATech.Ring.DotNet.Cli@7.1.0
