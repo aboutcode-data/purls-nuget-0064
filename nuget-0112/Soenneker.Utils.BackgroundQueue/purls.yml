@@ -299,6 +299,7 @@
 - pkg:nuget/Soenneker.Utils.BackgroundQueue@11.0.2551
 - pkg:nuget/Soenneker.Utils.BackgroundQueue@11.0.2554
 - pkg:nuget/Soenneker.Utils.BackgroundQueue@11.0.2566
+- pkg:nuget/Soenneker.Utils.BackgroundQueue@11.0.2568
 - pkg:nuget/Soenneker.Utils.BackgroundQueue@2.0.1
 - pkg:nuget/Soenneker.Utils.BackgroundQueue@2.0.10
 - pkg:nuget/Soenneker.Utils.BackgroundQueue@2.0.11
