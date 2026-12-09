@@ -4,6 +4,7 @@
 - pkg:nuget/Soenneker.Messages.MsTeams@11.0.462
 - pkg:nuget/Soenneker.Messages.MsTeams@11.0.469
 - pkg:nuget/Soenneker.Messages.MsTeams@11.0.476
+- pkg:nuget/Soenneker.Messages.MsTeams@11.0.481
 - pkg:nuget/Soenneker.Messages.MsTeams@3.0.1
 - pkg:nuget/Soenneker.Messages.MsTeams@3.0.10
 - pkg:nuget/Soenneker.Messages.MsTeams@3.0.100
