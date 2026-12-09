@@ -24,3 +24,4 @@
 - pkg:nuget/kokos-me-dotnet-evodoc-proxy.Shared@1.5.1-dev-0
 - pkg:nuget/kokos-me-dotnet-evodoc-proxy.Shared@1.5.2-dev-2
 - pkg:nuget/kokos-me-dotnet-evodoc-proxy.Shared@1.5.2-feature.feat-694-usercode-history.695
+- pkg:nuget/kokos-me-dotnet-evodoc-proxy.Shared@1.5.2-feature.feat-696-erp-filtri-or-documenti.697
