@@ -8,6 +8,7 @@
 - pkg:nuget/Soenneker.DNSimple.Delegation@11.0.682
 - pkg:nuget/Soenneker.DNSimple.Delegation@11.0.683
 - pkg:nuget/Soenneker.DNSimple.Delegation@11.0.691
+- pkg:nuget/Soenneker.DNSimple.Delegation@11.0.693
 - pkg:nuget/Soenneker.DNSimple.Delegation@3.0.1
 - pkg:nuget/Soenneker.DNSimple.Delegation@3.0.10
 - pkg:nuget/Soenneker.DNSimple.Delegation@3.0.100
