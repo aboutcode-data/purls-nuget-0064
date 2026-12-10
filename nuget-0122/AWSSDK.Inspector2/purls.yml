@@ -754,3 +754,4 @@
 - pkg:nuget/AWSSDK.Inspector2@4.0.9.6
 - pkg:nuget/AWSSDK.Inspector2@4.0.9.7
 - pkg:nuget/AWSSDK.Inspector2@4.0.9.8
+- pkg:nuget/AWSSDK.Inspector2@4.1.3.3
