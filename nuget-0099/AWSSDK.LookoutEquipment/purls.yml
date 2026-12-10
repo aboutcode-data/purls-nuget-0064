@@ -841,3 +841,4 @@
 - pkg:nuget/AWSSDK.LookoutEquipment@4.0.101.1
 - pkg:nuget/AWSSDK.LookoutEquipment@4.0.2.10
 - pkg:nuget/AWSSDK.LookoutEquipment@4.0.2.5
+- pkg:nuget/AWSSDK.LookoutEquipment@4.1.0.5
