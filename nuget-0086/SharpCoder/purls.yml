@@ -16,6 +16,7 @@
 - pkg:nuget/SharpCoder@0.26.0-beta.211
 - pkg:nuget/SharpCoder@0.26.0-beta.222
 - pkg:nuget/SharpCoder@0.26.0-beta.223
+- pkg:nuget/SharpCoder@0.28.0-beta.236
 - pkg:nuget/SharpCoder@0.4.4
 - pkg:nuget/SharpCoder@0.5.0
 - pkg:nuget/SharpCoder@0.5.0-beta.31
