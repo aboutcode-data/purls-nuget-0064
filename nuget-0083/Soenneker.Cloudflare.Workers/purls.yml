@@ -12,6 +12,7 @@
 - pkg:nuget/Soenneker.Cloudflare.Workers@11.0.673
 - pkg:nuget/Soenneker.Cloudflare.Workers@11.0.680
 - pkg:nuget/Soenneker.Cloudflare.Workers@11.0.682
+- pkg:nuget/Soenneker.Cloudflare.Workers@11.0.694
 - pkg:nuget/Soenneker.Cloudflare.Workers@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Workers@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Workers@3.0.100
