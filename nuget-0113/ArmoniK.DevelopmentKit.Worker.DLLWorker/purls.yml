@@ -1699,6 +1699,7 @@
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.DLLWorker@0.19.10-01992g8b1e0fb3.2.sha.8b1e0fb3
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.DLLWorker@0.19.10-01992ga5aa1dd8.2.sha.a5aa1dd8
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.DLLWorker@0.19.10-01992gf10bd1d0.2.sha.f10bd1d0
+- pkg:nuget/ArmoniK.DevelopmentKit.Worker.DLLWorker@0.19.10-01994g249e9a8d.4.sha.249e9a8d
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.DLLWorker@0.19.2-01912g04ecccd0.2.sha.04ecccd0
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.DLLWorker@0.19.2-01912g309d80c1.2.sha.309d80c1
 - pkg:nuget/ArmoniK.DevelopmentKit.Worker.DLLWorker@0.19.2-01912g3b27d75a.2.sha.3b27d75a
