@@ -7,6 +7,7 @@
 - pkg:nuget/Soenneker.GitLab.HttpClients@11.0.182
 - pkg:nuget/Soenneker.GitLab.HttpClients@11.0.199
 - pkg:nuget/Soenneker.GitLab.HttpClients@11.0.200
+- pkg:nuget/Soenneker.GitLab.HttpClients@11.0.205
 - pkg:nuget/Soenneker.GitLab.HttpClients@4.0.103
 - pkg:nuget/Soenneker.GitLab.HttpClients@4.0.106
 - pkg:nuget/Soenneker.GitLab.HttpClients@4.0.108
