@@ -141,3 +141,6 @@
 - pkg:nuget/Credfeto.Package.Update.linux-x64@1.10.219.2962-main
 - pkg:nuget/Credfeto.Package.Update.linux-x64@1.10.219.2963-main
 - pkg:nuget/Credfeto.Package.Update.linux-x64@1.10.219.2980-main
+- pkg:nuget/Credfeto.Package.Update.linux-x64@1.10.219.2995-main
+- pkg:nuget/Credfeto.Package.Update.linux-x64@1.10.219.2996-main
+- pkg:nuget/Credfeto.Package.Update.linux-x64@1.10.220.2999-main
