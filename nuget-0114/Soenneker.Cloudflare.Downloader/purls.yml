@@ -20,6 +20,7 @@
 - pkg:nuget/Soenneker.Cloudflare.Downloader@11.0.526
 - pkg:nuget/Soenneker.Cloudflare.Downloader@11.0.528
 - pkg:nuget/Soenneker.Cloudflare.Downloader@11.0.529
+- pkg:nuget/Soenneker.Cloudflare.Downloader@11.0.533
 - pkg:nuget/Soenneker.Cloudflare.Downloader@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Downloader@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Downloader@3.0.11
