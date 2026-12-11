@@ -197,4 +197,5 @@
 - pkg:nuget/GrayMint.Common.AspNetCore@2.1.323
 - pkg:nuget/GrayMint.Common.AspNetCore@3.0.11
 - pkg:nuget/GrayMint.Common.AspNetCore@3.0.13
+- pkg:nuget/GrayMint.Common.AspNetCore@3.0.17
 - pkg:nuget/GrayMint.Common.AspNetCore@3.0.3
