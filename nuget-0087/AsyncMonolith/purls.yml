@@ -9,6 +9,7 @@
 - pkg:nuget/AsyncMonolith@1.0.8
 - pkg:nuget/AsyncMonolith@1.0.9
 - pkg:nuget/AsyncMonolith@1.0.9.1
+- pkg:nuget/AsyncMonolith@11.3.0
 - pkg:nuget/AsyncMonolith@8.0.0
 - pkg:nuget/AsyncMonolith@8.0.1
 - pkg:nuget/AsyncMonolith@8.0.7
