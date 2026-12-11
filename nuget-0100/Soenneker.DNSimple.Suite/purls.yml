@@ -21,6 +21,7 @@
 - pkg:nuget/Soenneker.DNSimple.Suite@11.0.2023
 - pkg:nuget/Soenneker.DNSimple.Suite@11.0.2025
 - pkg:nuget/Soenneker.DNSimple.Suite@11.0.2031
+- pkg:nuget/Soenneker.DNSimple.Suite@11.0.2038
 - pkg:nuget/Soenneker.DNSimple.Suite@3.0.1
 - pkg:nuget/Soenneker.DNSimple.Suite@3.0.10
 - pkg:nuget/Soenneker.DNSimple.Suite@3.0.100
