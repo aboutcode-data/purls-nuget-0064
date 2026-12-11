@@ -471,3 +471,5 @@
 - pkg:nuget/Beamable.Microservice.SourceGen@7.1.0-PREVIEW.RC1
 - pkg:nuget/Beamable.Microservice.SourceGen@7.2.0-PREVIEW.RC3
 - pkg:nuget/Beamable.Microservice.SourceGen@7.2.3-PREVIEW.RC1
+- pkg:nuget/Beamable.Microservice.SourceGen@7.4.1-PREVIEW.RC1
+- pkg:nuget/Beamable.Microservice.SourceGen@7.4.1-PREVIEW.RC2
