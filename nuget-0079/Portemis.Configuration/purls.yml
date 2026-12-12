@@ -1345,4 +1345,5 @@
 - pkg:nuget/Portemis.Configuration@5.0.45
 - pkg:nuget/Portemis.Configuration@5.0.53
 - pkg:nuget/Portemis.Configuration@5.0.54
+- pkg:nuget/Portemis.Configuration@5.0.74
 - pkg:nuget/Portemis.Configuration@5.0.8
