@@ -3,6 +3,7 @@
 - pkg:nuget/NewHeap.Platform.AspNet.Common.SqlServer@23.0.1
 - pkg:nuget/NewHeap.Platform.AspNet.Common.SqlServer@34.0.0
 - pkg:nuget/NewHeap.Platform.AspNet.Common.SqlServer@37.0.0
+- pkg:nuget/NewHeap.Platform.AspNet.Common.SqlServer@41.1.0
 - pkg:nuget/NewHeap.Platform.AspNet.Common.SqlServer@7.0.0
 - pkg:nuget/NewHeap.Platform.AspNet.Common.SqlServer@7.1.0
 - pkg:nuget/NewHeap.Platform.AspNet.Common.SqlServer@7.2.0
