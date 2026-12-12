@@ -1148,3 +1148,4 @@
 - pkg:nuget/Finbourne.Horizon.Sdk@2.4.30
 - pkg:nuget/Finbourne.Horizon.Sdk@2.4.39
 - pkg:nuget/Finbourne.Horizon.Sdk@2.4.52
+- pkg:nuget/Finbourne.Horizon.Sdk@3.0.6
