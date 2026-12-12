@@ -77,3 +77,4 @@
 - pkg:nuget/GrayMint.Authorization.UserManagement.UserProviders@6.1.1
 - pkg:nuget/GrayMint.Authorization.UserManagement.UserProviders@6.2.1
 - pkg:nuget/GrayMint.Authorization.UserManagement.UserProviders@6.2.3
+- pkg:nuget/GrayMint.Authorization.UserManagement.UserProviders@6.3.3
