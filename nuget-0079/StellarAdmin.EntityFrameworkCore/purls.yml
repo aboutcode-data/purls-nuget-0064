@@ -1,6 +1,8 @@
 - pkg:nuget/StellarAdmin.EntityFrameworkCore@0.10.0
 - pkg:nuget/StellarAdmin.EntityFrameworkCore@0.105.0
+- pkg:nuget/StellarAdmin.EntityFrameworkCore@0.106.0
 - pkg:nuget/StellarAdmin.EntityFrameworkCore@0.11.0
+- pkg:nuget/StellarAdmin.EntityFrameworkCore@0.112.0
 - pkg:nuget/StellarAdmin.EntityFrameworkCore@0.12.0
 - pkg:nuget/StellarAdmin.EntityFrameworkCore@0.13.0
 - pkg:nuget/StellarAdmin.EntityFrameworkCore@0.15.0
