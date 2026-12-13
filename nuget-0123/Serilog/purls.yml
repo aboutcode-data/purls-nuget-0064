@@ -584,3 +584,4 @@
 - pkg:nuget/Serilog@4.3.1-dev-02385
 - pkg:nuget/Serilog@4.3.1-dev-02387
 - pkg:nuget/Serilog@4.3.2-dev-02430
+- pkg:nuget/Serilog@4.4.3-dev-02524
