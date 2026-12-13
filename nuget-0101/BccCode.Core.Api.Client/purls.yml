@@ -163,3 +163,13 @@
 - pkg:nuget/BccCode.Core.Api.Client@0.0.977
 - pkg:nuget/BccCode.Core.Api.Client@1.0.43-beta
 - pkg:nuget/BccCode.Core.Api.Client@1.0.44-beta
+- pkg:nuget/BccCode.Core.Api.Client@1.0.57-beta
+- pkg:nuget/BccCode.Core.Api.Client@1.0.62-beta
+- pkg:nuget/BccCode.Core.Api.Client@1.0.63-beta
+- pkg:nuget/BccCode.Core.Api.Client@1.0.65-beta
+- pkg:nuget/BccCode.Core.Api.Client@1.0.67-beta
+- pkg:nuget/BccCode.Core.Api.Client@1.0.82-beta
+- pkg:nuget/BccCode.Core.Api.Client@1.0.83-beta
+- pkg:nuget/BccCode.Core.Api.Client@1.0.91-beta
+- pkg:nuget/BccCode.Core.Api.Client@1.0.92-beta
+- pkg:nuget/BccCode.Core.Api.Client@1.0.94-beta
