@@ -20,3 +20,4 @@
 - pkg:nuget/Musoq.DataSources.Git@3.0.0-alpha.3
 - pkg:nuget/Musoq.DataSources.Git@3.0.1-alpha.1
 - pkg:nuget/Musoq.DataSources.Git@4.0.6
+- pkg:nuget/Musoq.DataSources.Git@4.0.8

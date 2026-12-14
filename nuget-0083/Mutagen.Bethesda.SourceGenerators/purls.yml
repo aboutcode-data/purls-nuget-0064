@@ -478,4 +478,6 @@
 - pkg:nuget/Mutagen.Bethesda.SourceGenerators@0.54.0-alpha.8
 - pkg:nuget/Mutagen.Bethesda.SourceGenerators@0.54.0-alpha.90
 - pkg:nuget/Mutagen.Bethesda.SourceGenerators@0.55.0-alpha.113
+- pkg:nuget/Mutagen.Bethesda.SourceGenerators@0.55.0-alpha.190
+- pkg:nuget/Mutagen.Bethesda.SourceGenerators@0.55.0-alpha.191
 - pkg:nuget/Mutagen.Bethesda.SourceGenerators@0.55.0-alpha.4
