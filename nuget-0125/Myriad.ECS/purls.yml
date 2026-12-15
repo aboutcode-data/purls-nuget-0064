@@ -143,6 +143,7 @@
 - pkg:nuget/Myriad.ECS@51.4.6
 - pkg:nuget/Myriad.ECS@51.4.7
 - pkg:nuget/Myriad.ECS@52.1.0
+- pkg:nuget/Myriad.ECS@54.0.0
 - pkg:nuget/Myriad.ECS@6.0.0
 - pkg:nuget/Myriad.ECS@6.0.1
 - pkg:nuget/Myriad.ECS@6.1.0
