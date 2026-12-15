@@ -305,6 +305,8 @@
 - pkg:nuget/Soenneker.ServiceBus.Suite@11.0.3336
 - pkg:nuget/Soenneker.ServiceBus.Suite@11.0.3340
 - pkg:nuget/Soenneker.ServiceBus.Suite@11.0.3354
+- pkg:nuget/Soenneker.ServiceBus.Suite@11.0.3357
+- pkg:nuget/Soenneker.ServiceBus.Suite@11.0.3359
 - pkg:nuget/Soenneker.ServiceBus.Suite@2.0.1
 - pkg:nuget/Soenneker.ServiceBus.Suite@2.0.2
 - pkg:nuget/Soenneker.ServiceBus.Suite@2.0.288
