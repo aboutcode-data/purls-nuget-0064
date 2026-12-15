@@ -40,3 +40,4 @@
 - pkg:nuget/Hexalith.EventStore.Admin.Server@3.92.0
 - pkg:nuget/Hexalith.EventStore.Admin.Server@3.99.0
 - pkg:nuget/Hexalith.EventStore.Admin.Server@5.0.1
+- pkg:nuget/Hexalith.EventStore.Admin.Server@7.0.0
