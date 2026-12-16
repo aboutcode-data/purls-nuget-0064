@@ -1,4 +1,5 @@
 - pkg:nuget/Jumoo.TranslationManager.CSV@17.0.0
 - pkg:nuget/Jumoo.TranslationManager.CSV@17.0.0-beta
 - pkg:nuget/Jumoo.TranslationManager.CSV@17.0.0-beta2
+- pkg:nuget/Jumoo.TranslationManager.CSV@17.0.2
 - pkg:nuget/Jumoo.TranslationManager.CSV@19.0.0
