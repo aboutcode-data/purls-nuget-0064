@@ -463,6 +463,11 @@
 - pkg:nuget/Soenneker.Cosmos.Repository@11.0.8633
 - pkg:nuget/Soenneker.Cosmos.Repository@11.0.8638
 - pkg:nuget/Soenneker.Cosmos.Repository@11.0.8640
+- pkg:nuget/Soenneker.Cosmos.Repository@11.0.8644
+- pkg:nuget/Soenneker.Cosmos.Repository@11.0.8647
+- pkg:nuget/Soenneker.Cosmos.Repository@11.0.8650
+- pkg:nuget/Soenneker.Cosmos.Repository@11.0.8651
+- pkg:nuget/Soenneker.Cosmos.Repository@11.0.8654
 - pkg:nuget/Soenneker.Cosmos.Repository@2.0.1
 - pkg:nuget/Soenneker.Cosmos.Repository@2.0.10
 - pkg:nuget/Soenneker.Cosmos.Repository@2.0.11
