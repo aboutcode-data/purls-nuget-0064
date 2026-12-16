@@ -5,6 +5,7 @@
 - pkg:nuget/Soenneker.TikTok.OpenApiClient@11.0.63
 - pkg:nuget/Soenneker.TikTok.OpenApiClient@11.0.66
 - pkg:nuget/Soenneker.TikTok.OpenApiClient@11.0.69
+- pkg:nuget/Soenneker.TikTok.OpenApiClient@11.0.78
 - pkg:nuget/Soenneker.TikTok.OpenApiClient@4.0.14
 - pkg:nuget/Soenneker.TikTok.OpenApiClient@4.0.15
 - pkg:nuget/Soenneker.TikTok.OpenApiClient@4.0.23
