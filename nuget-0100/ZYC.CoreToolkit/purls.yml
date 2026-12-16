@@ -38,3 +38,5 @@
 - pkg:nuget/ZYC.CoreToolkit@3.9.2
 - pkg:nuget/ZYC.CoreToolkit@4.0.7
 - pkg:nuget/ZYC.CoreToolkit@4.0.8
+- pkg:nuget/ZYC.CoreToolkit@4.1.2
+- pkg:nuget/ZYC.CoreToolkit@4.1.3
