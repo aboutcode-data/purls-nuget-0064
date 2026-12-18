@@ -216,3 +216,4 @@
 - pkg:nuget/AWSSDK.NotificationsContacts@4.0.3.5
 - pkg:nuget/AWSSDK.NotificationsContacts@4.1.0.5
 - pkg:nuget/AWSSDK.NotificationsContacts@4.1.100
+- pkg:nuget/AWSSDK.NotificationsContacts@4.1.100.1
