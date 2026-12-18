@@ -119,6 +119,7 @@
 - pkg:nuget/BrowserStack.TestAdapter@0.56.1
 - pkg:nuget/BrowserStack.TestAdapter@0.57.0
 - pkg:nuget/BrowserStack.TestAdapter@0.57.3
+- pkg:nuget/BrowserStack.TestAdapter@0.57.4
 - pkg:nuget/BrowserStack.TestAdapter@0.6.0
 - pkg:nuget/BrowserStack.TestAdapter@0.7.0
 - pkg:nuget/BrowserStack.TestAdapter@0.8.0
