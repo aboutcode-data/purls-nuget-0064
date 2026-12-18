@@ -528,3 +528,4 @@
 - pkg:nuget/AWSSDK.IVSRealTime@4.0.8.5
 - pkg:nuget/AWSSDK.IVSRealTime@4.1.0
 - pkg:nuget/AWSSDK.IVSRealTime@4.1.0.5
+- pkg:nuget/AWSSDK.IVSRealTime@4.1.100.1
