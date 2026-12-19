@@ -48,3 +48,4 @@
 - pkg:nuget/Senparc.CO2NET.AspNet@2.1.0
 - pkg:nuget/Senparc.CO2NET.AspNet@2.1.0-beta1
 - pkg:nuget/Senparc.CO2NET.AspNet@2.1.0.1
+- pkg:nuget/Senparc.CO2NET.AspNet@3.0.0
