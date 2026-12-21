@@ -418,3 +418,4 @@
 - pkg:nuget/Pulumi.CloudInit@1.7.0-alpha.1796794776
 - pkg:nuget/Pulumi.CloudInit@1.7.0-alpha.1797002481
 - pkg:nuget/Pulumi.CloudInit@1.7.0-alpha.1797572182
+- pkg:nuget/Pulumi.CloudInit@1.7.0-alpha.1797831398
