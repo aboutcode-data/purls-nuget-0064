@@ -163,4 +163,5 @@
 - pkg:nuget/Umbraco.Forms.StaticAssets@18.1.0-rc
 - pkg:nuget/Umbraco.Forms.StaticAssets@18.2.1
 - pkg:nuget/Umbraco.Forms.StaticAssets@18.3.0-rc
+- pkg:nuget/Umbraco.Forms.StaticAssets@18.4.0
 - pkg:nuget/Umbraco.Forms.StaticAssets@18.4.0-rc
