@@ -11,3 +11,5 @@
 - pkg:nuget/Cratis.Showrunner.Notes.Contracts@4.3.0
 - pkg:nuget/Cratis.Showrunner.Notes.Contracts@4.7.0
 - pkg:nuget/Cratis.Showrunner.Notes.Contracts@4.8.0
+- pkg:nuget/Cratis.Showrunner.Notes.Contracts@5.1.1
+- pkg:nuget/Cratis.Showrunner.Notes.Contracts@5.5.0
