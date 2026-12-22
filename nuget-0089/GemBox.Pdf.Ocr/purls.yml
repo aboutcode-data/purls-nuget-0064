@@ -843,6 +843,8 @@
 - pkg:nuget/GemBox.Pdf.Ocr@2026.12.108
 - pkg:nuget/GemBox.Pdf.Ocr@2026.12.111
 - pkg:nuget/GemBox.Pdf.Ocr@2026.12.112
+- pkg:nuget/GemBox.Pdf.Ocr@2026.12.116
+- pkg:nuget/GemBox.Pdf.Ocr@2026.12.117
 - pkg:nuget/GemBox.Pdf.Ocr@2026.2.112
 - pkg:nuget/GemBox.Pdf.Ocr@2026.3.101
 - pkg:nuget/GemBox.Pdf.Ocr@2026.3.116
