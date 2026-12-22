@@ -165,6 +165,7 @@
 - pkg:nuget/Soenneker.Blob.Client@11.0.2306
 - pkg:nuget/Soenneker.Blob.Client@11.0.2324
 - pkg:nuget/Soenneker.Blob.Client@11.0.2327
+- pkg:nuget/Soenneker.Blob.Client@11.0.2334
 - pkg:nuget/Soenneker.Blob.Client@2.0.1
 - pkg:nuget/Soenneker.Blob.Client@2.0.154
 - pkg:nuget/Soenneker.Blob.Client@2.0.155
