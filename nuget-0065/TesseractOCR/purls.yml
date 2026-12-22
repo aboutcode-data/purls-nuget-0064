@@ -33,3 +33,4 @@
 - pkg:nuget/TesseractOCR@5.5.0
 - pkg:nuget/TesseractOCR@5.5.1
 - pkg:nuget/TesseractOCR@5.5.10
+- pkg:nuget/TesseractOCR@5.5.11
