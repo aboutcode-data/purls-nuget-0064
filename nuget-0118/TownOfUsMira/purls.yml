@@ -36,3 +36,5 @@
 - pkg:nuget/TownOfUsMira@1.7.9-ci.2062
 - pkg:nuget/TownOfUsMira@1.7.9-ci.2082
 - pkg:nuget/TownOfUsMira@1.7.9-ci.2090
+- pkg:nuget/TownOfUsMira@1.8.0-ci.2115
+- pkg:nuget/TownOfUsMira@1.8.0-ci.2132
