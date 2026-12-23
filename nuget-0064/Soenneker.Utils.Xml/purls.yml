@@ -139,6 +139,7 @@
 - pkg:nuget/Soenneker.Utils.Xml@11.0.1245
 - pkg:nuget/Soenneker.Utils.Xml@11.0.1249
 - pkg:nuget/Soenneker.Utils.Xml@11.0.1251
+- pkg:nuget/Soenneker.Utils.Xml@11.0.1255
 - pkg:nuget/Soenneker.Utils.Xml@2.0.1
 - pkg:nuget/Soenneker.Utils.Xml@2.0.127
 - pkg:nuget/Soenneker.Utils.Xml@2.0.128
