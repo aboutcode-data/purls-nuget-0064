@@ -98,3 +98,6 @@
 - pkg:nuget/dotllm@0.3.0-dev.6233
 - pkg:nuget/dotllm@0.3.0-dev.6367
 - pkg:nuget/dotllm@0.3.0-dev.6547
+- pkg:nuget/dotllm@0.3.0-dev.6638
+- pkg:nuget/dotllm@0.3.0-dev.6646
+- pkg:nuget/dotllm@0.3.0-dev.6666
