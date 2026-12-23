@@ -216,3 +216,4 @@
 - pkg:nuget/Ark.Tools.AspNetCore.BasicAuthAuth0Proxy@6.1.1
 - pkg:nuget/Ark.Tools.AspNetCore.BasicAuthAuth0Proxy@7.0.0-beta06
 - pkg:nuget/Ark.Tools.AspNetCore.BasicAuthAuth0Proxy@7.0.0-beta19
+- pkg:nuget/Ark.Tools.AspNetCore.BasicAuthAuth0Proxy@7.3.0
