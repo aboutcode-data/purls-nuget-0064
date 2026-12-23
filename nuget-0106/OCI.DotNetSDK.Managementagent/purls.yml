@@ -59,6 +59,7 @@
 - pkg:nuget/OCI.DotNetSDK.Managementagent@15.1.0
 - pkg:nuget/OCI.DotNetSDK.Managementagent@15.2.0
 - pkg:nuget/OCI.DotNetSDK.Managementagent@156.0.0
+- pkg:nuget/OCI.DotNetSDK.Managementagent@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Managementagent@16.0.0
 - pkg:nuget/OCI.DotNetSDK.Managementagent@17.0.0
 - pkg:nuget/OCI.DotNetSDK.Managementagent@17.1.0

@@ -50,6 +50,7 @@
 - pkg:nuget/OCI.DotNetSDK.Bastion@149.0.0
 - pkg:nuget/OCI.DotNetSDK.Bastion@150.0.0
 - pkg:nuget/OCI.DotNetSDK.Bastion@151.0.0
+- pkg:nuget/OCI.DotNetSDK.Bastion@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Bastion@19.0.0
 - pkg:nuget/OCI.DotNetSDK.Bastion@19.1.0
 - pkg:nuget/OCI.DotNetSDK.Bastion@19.2.0
