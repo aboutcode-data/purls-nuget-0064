@@ -26,6 +26,8 @@
 - pkg:nuget/Soenneker.Quark.Gen.Themes@11.0.385
 - pkg:nuget/Soenneker.Quark.Gen.Themes@11.0.391
 - pkg:nuget/Soenneker.Quark.Gen.Themes@11.0.396
+- pkg:nuget/Soenneker.Quark.Gen.Themes@11.0.402
+- pkg:nuget/Soenneker.Quark.Gen.Themes@11.0.404
 - pkg:nuget/Soenneker.Quark.Gen.Themes@4.0.111
 - pkg:nuget/Soenneker.Quark.Gen.Themes@4.0.125
 - pkg:nuget/Soenneker.Quark.Gen.Themes@4.0.127
