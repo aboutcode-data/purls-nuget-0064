@@ -14,6 +14,11 @@
 - pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@11.0.261
 - pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@11.0.265
 - pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@11.0.277
+- pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@11.0.291
+- pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@11.0.292
+- pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@11.0.294
+- pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@11.0.297
+- pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@11.0.298
 - pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@4.0.104
 - pkg:nuget/Soenneker.Twilio.OpenApiClientUtil@4.0.114
