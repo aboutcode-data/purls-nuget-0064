@@ -165,6 +165,7 @@
 - pkg:nuget/Radzen.Blazor@13.7.0
 - pkg:nuget/Radzen.Blazor@13.8.0
 - pkg:nuget/Radzen.Blazor@13.8.1
+- pkg:nuget/Radzen.Blazor@13.8.2
 - pkg:nuget/Radzen.Blazor@2.0.0
 - pkg:nuget/Radzen.Blazor@2.0.1
 - pkg:nuget/Radzen.Blazor@2.0.10
