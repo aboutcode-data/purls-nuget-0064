@@ -32,6 +32,7 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.Rulesets@11.0.1902
 - pkg:nuget/Soenneker.GitHub.Repositories.Rulesets@11.0.1905
 - pkg:nuget/Soenneker.GitHub.Repositories.Rulesets@11.0.1910
+- pkg:nuget/Soenneker.GitHub.Repositories.Rulesets@11.0.1917
 - pkg:nuget/Soenneker.GitHub.Repositories.Rulesets@3.0.1
 - pkg:nuget/Soenneker.GitHub.Repositories.Rulesets@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.Rulesets@3.0.100
