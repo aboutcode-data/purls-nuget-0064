@@ -13,6 +13,9 @@
 - pkg:nuget/Soenneker.Git.LibGit2Sharp@11.0.498
 - pkg:nuget/Soenneker.Git.LibGit2Sharp@11.0.500
 - pkg:nuget/Soenneker.Git.LibGit2Sharp@11.0.501
+- pkg:nuget/Soenneker.Git.LibGit2Sharp@11.0.505
+- pkg:nuget/Soenneker.Git.LibGit2Sharp@11.0.507
+- pkg:nuget/Soenneker.Git.LibGit2Sharp@11.0.510
 - pkg:nuget/Soenneker.Git.LibGit2Sharp@3.0.1
 - pkg:nuget/Soenneker.Git.LibGit2Sharp@3.0.10
 - pkg:nuget/Soenneker.Git.LibGit2Sharp@3.0.11
