@@ -49,6 +49,7 @@
 - pkg:nuget/OCI.DotNetSDK.Cloudmigrations@144.1.0
 - pkg:nuget/OCI.DotNetSDK.Cloudmigrations@151.0.0
 - pkg:nuget/OCI.DotNetSDK.Cloudmigrations@156.0.0
+- pkg:nuget/OCI.DotNetSDK.Cloudmigrations@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Cloudmigrations@45.0.0
 - pkg:nuget/OCI.DotNetSDK.Cloudmigrations@45.1.0
 - pkg:nuget/OCI.DotNetSDK.Cloudmigrations@46.0.0

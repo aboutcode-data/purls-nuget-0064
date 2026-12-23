@@ -47,6 +47,7 @@
 - pkg:nuget/OCI.DotNetSDK.Fleetsoftwareupdate@140.0.0
 - pkg:nuget/OCI.DotNetSDK.Fleetsoftwareupdate@144.1.0
 - pkg:nuget/OCI.DotNetSDK.Fleetsoftwareupdate@156.0.0
+- pkg:nuget/OCI.DotNetSDK.Fleetsoftwareupdate@157.0.0
 - pkg:nuget/OCI.DotNetSDK.Fleetsoftwareupdate@68.0.0
 - pkg:nuget/OCI.DotNetSDK.Fleetsoftwareupdate@69.0.0
 - pkg:nuget/OCI.DotNetSDK.Fleetsoftwareupdate@69.1.0
