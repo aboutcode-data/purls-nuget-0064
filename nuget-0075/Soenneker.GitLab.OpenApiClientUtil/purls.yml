@@ -18,6 +18,7 @@
 - pkg:nuget/Soenneker.GitLab.OpenApiClientUtil@11.0.409
 - pkg:nuget/Soenneker.GitLab.OpenApiClientUtil@11.0.411
 - pkg:nuget/Soenneker.GitLab.OpenApiClientUtil@11.0.412
+- pkg:nuget/Soenneker.GitLab.OpenApiClientUtil@11.0.413
 - pkg:nuget/Soenneker.GitLab.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.GitLab.OpenApiClientUtil@4.0.115
 - pkg:nuget/Soenneker.GitLab.OpenApiClientUtil@4.0.119
