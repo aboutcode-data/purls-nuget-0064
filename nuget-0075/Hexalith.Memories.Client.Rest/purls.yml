@@ -32,3 +32,5 @@
 - pkg:nuget/Hexalith.Memories.Client.Rest@3.0.3
 - pkg:nuget/Hexalith.Memories.Client.Rest@3.0.9
 - pkg:nuget/Hexalith.Memories.Client.Rest@4.2.0
+- pkg:nuget/Hexalith.Memories.Client.Rest@4.5.0
+- pkg:nuget/Hexalith.Memories.Client.Rest@4.6.0
