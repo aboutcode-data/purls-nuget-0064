@@ -1,4 +1,7 @@
 - pkg:nuget/Soenneker.Reddit.Ads.OpenApiClientUtil@11.0.111
+- pkg:nuget/Soenneker.Reddit.Ads.OpenApiClientUtil@11.0.119
+- pkg:nuget/Soenneker.Reddit.Ads.OpenApiClientUtil@11.0.120
+- pkg:nuget/Soenneker.Reddit.Ads.OpenApiClientUtil@11.0.122
 - pkg:nuget/Soenneker.Reddit.Ads.OpenApiClientUtil@11.0.29
 - pkg:nuget/Soenneker.Reddit.Ads.OpenApiClientUtil@11.0.31
 - pkg:nuget/Soenneker.Reddit.Ads.OpenApiClientUtil@11.0.32
