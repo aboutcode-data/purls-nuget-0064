@@ -19,6 +19,7 @@
 - pkg:nuget/Soenneker.Windmill.OpenApiClientUtil@11.0.341
 - pkg:nuget/Soenneker.Windmill.OpenApiClientUtil@11.0.350
 - pkg:nuget/Soenneker.Windmill.OpenApiClientUtil@11.0.352
+- pkg:nuget/Soenneker.Windmill.OpenApiClientUtil@11.0.354
 - pkg:nuget/Soenneker.Windmill.OpenApiClientUtil@4.0.11
 - pkg:nuget/Soenneker.Windmill.OpenApiClientUtil@4.0.124
 - pkg:nuget/Soenneker.Windmill.OpenApiClientUtil@4.0.137
