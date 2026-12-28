@@ -1,3 +1,17 @@
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.103
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.108
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.115
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.116
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.122
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.134
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.141
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.145
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.146
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.148
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.163
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.95
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.98
+- pkg:nuget/Soenneker.DigitalOcean.HttpClients@11.0.99
 - pkg:nuget/Soenneker.DigitalOcean.HttpClients@4.0.18
 - pkg:nuget/Soenneker.DigitalOcean.HttpClients@4.0.19
 - pkg:nuget/Soenneker.DigitalOcean.HttpClients@4.0.26
