@@ -25,6 +25,7 @@
 - pkg:nuget/Sundew.CommandLine@10.0.19%2B59d223fd34
 - pkg:nuget/Sundew.CommandLine@10.0.2%2Bbfd8124687
 - pkg:nuget/Sundew.CommandLine@10.0.2-u20230416-224316-ci%2Bbfd8124687
+- pkg:nuget/Sundew.CommandLine@10.0.23-u20261228-234644-ci%2Bdc212b4478
 - pkg:nuget/Sundew.CommandLine@10.0.3%2Bfa0dc29277
 - pkg:nuget/Sundew.CommandLine@10.0.3-u20231121-215445-ci%2Bfa0dc29277
 - pkg:nuget/Sundew.CommandLine@10.0.4%2Bff63a21479
