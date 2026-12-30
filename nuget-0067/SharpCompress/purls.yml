@@ -62,3 +62,4 @@
 - pkg:nuget/SharpCompress@0.50.11
 - pkg:nuget/SharpCompress@0.50.4
 - pkg:nuget/SharpCompress@0.50.7
+- pkg:nuget/SharpCompress@0.51.0-beta.726
