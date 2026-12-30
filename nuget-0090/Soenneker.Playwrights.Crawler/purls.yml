@@ -19,6 +19,9 @@
 - pkg:nuget/Soenneker.Playwrights.Crawler@11.0.446
 - pkg:nuget/Soenneker.Playwrights.Crawler@11.0.455
 - pkg:nuget/Soenneker.Playwrights.Crawler@11.0.459
+- pkg:nuget/Soenneker.Playwrights.Crawler@11.0.479
+- pkg:nuget/Soenneker.Playwrights.Crawler@11.0.480
+- pkg:nuget/Soenneker.Playwrights.Crawler@11.0.482
 - pkg:nuget/Soenneker.Playwrights.Crawler@4.0.1
 - pkg:nuget/Soenneker.Playwrights.Crawler@4.0.108
 - pkg:nuget/Soenneker.Playwrights.Crawler@4.0.121
