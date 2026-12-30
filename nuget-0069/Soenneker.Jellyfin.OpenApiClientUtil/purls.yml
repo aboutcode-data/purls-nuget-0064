@@ -4,6 +4,8 @@
 - pkg:nuget/Soenneker.Jellyfin.OpenApiClientUtil@11.0.111
 - pkg:nuget/Soenneker.Jellyfin.OpenApiClientUtil@11.0.120
 - pkg:nuget/Soenneker.Jellyfin.OpenApiClientUtil@11.0.133
+- pkg:nuget/Soenneker.Jellyfin.OpenApiClientUtil@11.0.140
+- pkg:nuget/Soenneker.Jellyfin.OpenApiClientUtil@11.0.141
 - pkg:nuget/Soenneker.Jellyfin.OpenApiClientUtil@11.0.52
 - pkg:nuget/Soenneker.Jellyfin.OpenApiClientUtil@11.0.58
 - pkg:nuget/Soenneker.Jellyfin.OpenApiClientUtil@11.0.62
