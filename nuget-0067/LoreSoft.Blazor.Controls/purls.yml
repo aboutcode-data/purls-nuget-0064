@@ -29,6 +29,7 @@
 - pkg:nuget/LoreSoft.Blazor.Controls@13.2.1
 - pkg:nuget/LoreSoft.Blazor.Controls@13.6.7
 - pkg:nuget/LoreSoft.Blazor.Controls@13.6.8
+- pkg:nuget/LoreSoft.Blazor.Controls@14.1.0
 - pkg:nuget/LoreSoft.Blazor.Controls@2.0.0.13
 - pkg:nuget/LoreSoft.Blazor.Controls@2.0.0.14
 - pkg:nuget/LoreSoft.Blazor.Controls@2.0.0.20
