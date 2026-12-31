@@ -30,6 +30,8 @@
 - pkg:nuget/Soenneker.Cloudflare.Speed@11.0.679
 - pkg:nuget/Soenneker.Cloudflare.Speed@11.0.681
 - pkg:nuget/Soenneker.Cloudflare.Speed@11.0.682
+- pkg:nuget/Soenneker.Cloudflare.Speed@11.0.695
+- pkg:nuget/Soenneker.Cloudflare.Speed@11.0.696
 - pkg:nuget/Soenneker.Cloudflare.Speed@3.0.1
 - pkg:nuget/Soenneker.Cloudflare.Speed@3.0.10
 - pkg:nuget/Soenneker.Cloudflare.Speed@3.0.100
