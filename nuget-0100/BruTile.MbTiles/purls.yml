@@ -35,3 +35,4 @@
 - pkg:nuget/BruTile.MbTiles@6.0.0-beta.4
 - pkg:nuget/BruTile.MbTiles@6.0.0-beta.5
 - pkg:nuget/BruTile.MbTiles@6.0.0-rc.1
+- pkg:nuget/BruTile.MbTiles@6.1.0-beta.2
