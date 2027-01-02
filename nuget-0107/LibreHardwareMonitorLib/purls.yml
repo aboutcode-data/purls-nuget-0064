@@ -534,3 +534,6 @@
 - pkg:nuget/LibreHardwareMonitorLib@0.9.7-pre818
 - pkg:nuget/LibreHardwareMonitorLib@0.9.7-pre825
 - pkg:nuget/LibreHardwareMonitorLib@0.9.7-pre826
+- pkg:nuget/LibreHardwareMonitorLib@0.9.7-pre830
+- pkg:nuget/LibreHardwareMonitorLib@0.9.7-pre831
+- pkg:nuget/LibreHardwareMonitorLib@0.9.7-pre832
