@@ -85,3 +85,4 @@
 - pkg:nuget/Eventuous.GooglePubSub@1.0.0-alpha.0.19
 - pkg:nuget/Eventuous.GooglePubSub@1.0.0-alpha.0.23
 - pkg:nuget/Eventuous.GooglePubSub@1.0.0-alpha.0.27
+- pkg:nuget/Eventuous.GooglePubSub@1.0.0-alpha.0.35
