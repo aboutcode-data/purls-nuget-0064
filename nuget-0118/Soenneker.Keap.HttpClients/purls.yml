@@ -13,6 +13,7 @@
 - pkg:nuget/Soenneker.Keap.HttpClients@11.0.161
 - pkg:nuget/Soenneker.Keap.HttpClients@11.0.171
 - pkg:nuget/Soenneker.Keap.HttpClients@11.0.173
+- pkg:nuget/Soenneker.Keap.HttpClients@11.0.183
 - pkg:nuget/Soenneker.Keap.HttpClients@11.0.97
 - pkg:nuget/Soenneker.Keap.HttpClients@4.0.13
 - pkg:nuget/Soenneker.Keap.HttpClients@4.0.25
