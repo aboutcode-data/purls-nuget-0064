@@ -5,3 +5,4 @@
 - pkg:nuget/Compze.DependencyInjection@0.19.1-alpha
 - pkg:nuget/Compze.DependencyInjection@0.20.0-alpha
 - pkg:nuget/Compze.DependencyInjection@0.3.0-alpha
+- pkg:nuget/Compze.DependencyInjection@0.76.0-alpha
