@@ -9,3 +9,4 @@
 - pkg:nuget/IdentitySuite.EntityFrameworkCore.SqlServer@1.1.1
 - pkg:nuget/IdentitySuite.EntityFrameworkCore.SqlServer@2.0.1
 - pkg:nuget/IdentitySuite.EntityFrameworkCore.SqlServer@3.2.5
+- pkg:nuget/IdentitySuite.EntityFrameworkCore.SqlServer@3.2.6
