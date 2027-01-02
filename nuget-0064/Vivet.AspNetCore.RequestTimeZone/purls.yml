@@ -26,6 +26,8 @@
 - pkg:nuget/Vivet.AspNetCore.RequestTimeZone@1.1.7
 - pkg:nuget/Vivet.AspNetCore.RequestTimeZone@1.1.8
 - pkg:nuget/Vivet.AspNetCore.RequestTimeZone@1.1.9
+- pkg:nuget/Vivet.AspNetCore.RequestTimeZone@11.0.0
+- pkg:nuget/Vivet.AspNetCore.RequestTimeZone@11.0.1
 - pkg:nuget/Vivet.AspNetCore.RequestTimeZone@3.0.0
 - pkg:nuget/Vivet.AspNetCore.RequestTimeZone@3.0.1
 - pkg:nuget/Vivet.AspNetCore.RequestTimeZone@3.1.0
