@@ -23,4 +23,7 @@
 - pkg:nuget/OBasePostgreDB@27.0.13
 - pkg:nuget/OBasePostgreDB@27.0.22
 - pkg:nuget/OBasePostgreDB@27.0.3
+- pkg:nuget/OBasePostgreDB@27.0.33
+- pkg:nuget/OBasePostgreDB@27.0.35
+- pkg:nuget/OBasePostgreDB@27.0.37
 - pkg:nuget/OBasePostgreDB@27.0.5
